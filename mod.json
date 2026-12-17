@@ -1,0 +1,19 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+  "id": "yourname.physics-blocks",
+  "name": "Physics Blocks",
+  "version": "v0.1.0",
+  "developer": "yourname",
+  "description": "Pushable, falling, stacking blocks with realistic physics.",
+  "settings": {
+    "block-group": { "type": "int", "name": "Physics block group", "default": 9001, "min": 1, "max": 9999 },
+    "lift-group": { "type": "int", "name": "Updraft zone group", "default": 9002, "min": 1, "max": 9999 },
+    "gravity": { "type": "float", "name": "Gravity", "default": 1800.0, "min": 100.0, "max": 6000.0 },
+    "friction": { "type": "float", "name": "Friction", "default": 0.6, "min": 0.0, "max": 2.0 },
+    "bounce": { "type": "float", "name": "Bounciness", "default": 0.15, "min": 0.0, "max": 0.95 },
+    "mass": { "type": "float", "name": "Block mass", "default": 2.0, "min": 0.2, "max": 20.0 },
+    "lift": { "type": "float", "name": "Updraft strength", "default": 3200.0, "min": 0.0, "max": 8000.0 },
+    "wake-distance": { "type": "float", "name": "Simulation radius", "default": 600.0, "min": 150.0, "max": 3000.0 }
+  }
+}
